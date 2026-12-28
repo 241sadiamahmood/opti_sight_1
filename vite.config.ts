@@ -6,9 +6,13 @@ import {defineConfig} from 'vite';
 
 export default defineConfig(() => {
   return {
-    plugins: [
-      react(),
-      tailwindcss(),
+    base: '/opti_sight_1/',
+  plugins: [
+    react(),
+    tailwindcss(),
+    // Keep your existing plugin here
+  ],
+  // Keep all your other existing settings
       // Copies src/assets into dist/ so root-relative URLs like
       // "/src/assets/images/..." (e.g. generate_image output) still resolve
       // in production builds. Do not remove.
